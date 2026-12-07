@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STOP THE CLOCK</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>STOP THE CLOCK</h1>
+        
+        <div class="timer" id="timer">00:00</div>
+        
+        <div id="targetDisplay">Target Time: 5 seconds</div>
+        
+        <div class="motivation" id="motivation">PICK A TIME AND TRY TO STOP THE CLOCK!</div>
+        
+        <div class="controls">
+             <input type="number" id="seconds" min="0.1" step="0.1" placeholder="Target seconds" value="5">
+
+            <button id="randomBtn" onclick="generateRandomGoal()">Random Goal</button>
+
+            <button id="resetBtn" onclick="resetTimer()">Reset</button>
+        </div>
+
+<div class="game-buttons">
+    <button id="startBtn" onclick="startCountdown()">Start</button>
+
+    <button id="stopBtn" onclick="stopGame()" disabled>Stop</button>
+</div>
+        
+        <div class="timer-status" id="status"></div>
+    </div>
+
+    <script src="script.js"> </script>
+</body>
+</html>
